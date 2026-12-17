@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block title %}Add Weight{% endblock %}
+
+{% block content %}
+
+<div class="auth-container">
+
+    <div class="auth-card">
+
+        <h2>Add Daily Weight</h2>
+
+        <p>Track your daily progress</p>
+
+        <form id="addWeightForm">
+
+            <div class="form-group">
+                <label>Weight (kg)</label>
+                <input type="number" id="weight" step="0.1" min="0.1" max="500" placeholder="Enter your weight"
+                    required>
+            </div>
+
+            <div class="form-group">
+                <label>Date</label>
+                <input type="date" id="weight-date" required>
+            </div>
+
+            <button type="submit" class="btn">
+                Save Weight
+            </button>
+
+        </form>
+
+        <p id="weight-error" class="error-message"></p>
+        <p id="weight-success" class="success-message"></p>
+
+        <p>
+            <a href="/dashboard">Back to Dashboard</a>
+        </p>
+
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard - Weight Loss Management{% endblock %}
+
+{% block content %}
+
+<div class="dashboard-container">
+
+    <div class="dashboard-header">
+        <div>
+            <h1>Weight Loss Dashboard</h1>
+            <p>Welcome to your personal weight tracking journey!</p>
+        </div>
+
+        <button class="logout-btn" id="logoutButton">
+            Logout
+        </button>
+    </div>
+
+    <div class="summary-container">
+
+        <div class="summary-card">
+            <h3>Current Weight</h3>
+            <h2 id="current-weight">-- kg</h2>
+        </div>
+
+        <div class="summary-card">
+            <h3>Previous Weight</h3>
+            <h2 id="previous-weight">-- kg</h2>
+        </div>
+
+        <div class="summary-card">
+            <h3>Weight Change</h3>
+            <h2 id="weight-change">-- kg</h2>
+        </div>
+
+    </div>
+
+    <div class="dashboard-actions">
+
+        <a href="/add-weight-page" class="btn">
+            Add Today's Weight
+        </a>
+
+        <a href="/weight-history-page" class="btn secondary-btn">
+            View Weight History
+        </a>
+
+    </div>
+
+    <p id="dashboard-error" class="error-message"></p>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+
+{% block title %}Weight History{% endblock %}
+
+{% block content %}
+
+<div class="dashboard-container">
+
+    <h1>Weight History</h1>
+
+    <p>View and manage your daily weight records.</p>
+
+    <div class="form-group">
+        <label>Search by Date</label>
+        <input type="date" id="search-date">
+    </div>
+
+    <button class="btn" id="search-button">
+        Search
+    </button>
+
+    <button class="btn secondary-btn" id="clear-search">
+        Clear
+    </button>
+
+    <p id="history-error" class="error-message"></p>
+
+    <table class="weight-table">
+
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Date</th>
+                <th>Weight (kg)</th>
+                <th>Added At</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody id="weight-list">
+        </tbody>
+
+    </table>
+
+    <br>
+
+    <a href="/dashboard">Back to Dashboard</a>
+
+</div>
+
+{% endblock %}
